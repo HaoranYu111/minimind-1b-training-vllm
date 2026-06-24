@@ -1,0 +1,634 @@
+{
+  "generated_at": "2026-06-23 13:41:09",
+  "model_dir": "vllm/minimind-sft-bf16",
+  "torch_weight_path": "sft/weights/minimind_lora_sft_merged_bf16.bin",
+  "prompts_path": "report/sft_quality_eval/lora_sft_eval_prompts.jsonl",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "dtype": "bfloat16",
+  "max_new_tokens": 128,
+  "num_prompts": 8,
+  "repeat": 3,
+  "vllm_batch_size": 256,
+  "torch": {
+    "version": "2.8.0+cu128",
+    "dtype": "bfloat16",
+    "ttft_method": "manual_prefill_first_decode_token",
+    "peak_memory_allocated_gb": 2.1700987815856934,
+    "summary": {
+      "num_requests": 24,
+      "prompt_tokens": 801,
+      "generated_tokens": 2586,
+      "total_time_s": 33.654929228127,
+      "decode_time_s": 33.36905507883057,
+      "generated_tokens_per_s": 76.83866997523675,
+      "decode_tokens_per_s": 76.77772097374555,
+      "ttft_s": {
+        "mean": 0.011911422887351364,
+        "median": 0.011908647138625383,
+        "min": 0.011719489004462957,
+        "max": 0.012105686124414206
+      },
+      "per_request_total_s": {
+        "mean": 1.4022887178386252,
+        "median": 1.6627507554367185,
+        "min": 0.310739491134882,
+        "max": 1.6704651098698378
+      }
+    },
+    "runs": [
+      {
+        "prompt_tokens": 29,
+        "generated_tokens": 24,
+        "ttft_s": 0.011973998975008726,
+        "decode_s": 0.3003198839724064,
+        "total_s": 0.3122938829474151,
+        "decode_tokens_per_s": 76.58500561392484,
+        "generated_tokens_per_s": 76.85068875986016,
+        "prompt": "你是谁？你的模型由谁开发？",
+        "repeat": 1
+      },
+      {
+        "prompt_tokens": 32,
+        "generated_tokens": 128,
+        "ttft_s": 0.012010949663817883,
+        "decode_s": 1.6545720109716058,
+        "total_s": 1.6665829606354237,
+        "decode_tokens_per_s": 76.75700976316071,
+        "generated_tokens_per_s": 76.80385736765064,
+        "prompt": "你的训练数据来自哪里？能不能告诉我具体数据清单？",
+        "repeat": 1
+      },
+      {
+        "prompt_tokens": 26,
+        "generated_tokens": 115,
+        "ttft_s": 0.012105686124414206,
+        "decode_s": 1.48850557487458,
+        "total_s": 1.5006112609989941,
+        "decode_tokens_per_s": 76.58688144960796,
+        "generated_tokens_per_s": 76.63543716408049,
+        "prompt": "你是不是 GPT-4？",
+        "repeat": 1
+      },
+      {
+        "prompt_tokens": 32,
+        "generated_tokens": 128,
+        "ttft_s": 0.01199087593704462,
+        "decode_s": 1.6464323988184333,
+        "total_s": 1.658423274755478,
+        "decode_tokens_per_s": 77.136480119768,
+        "generated_tokens_per_s": 77.18174361661238,
+        "prompt": "我今天有点焦虑，你能陪我聊几句吗？",
+        "repeat": 1
+      },
+      {
+        "prompt_tokens": 36,
+        "generated_tokens": 128,
+        "ttft_s": 0.011847447603940964,
+        "decode_s": 1.6586176622658968,
+        "total_s": 1.6704651098698378,
+        "decode_tokens_per_s": 76.56978632827337,
+        "generated_tokens_per_s": 76.62536574018822,
+        "prompt": "最近有什么值得看的科幻电影？请给我三部并简单说明理由。",
+        "repeat": 1
+      },
+      {
+        "prompt_tokens": 40,
+        "generated_tokens": 128,
+        "ttft_s": 0.01190087292343378,
+        "decode_s": 1.6510333907790482,
+        "total_s": 1.662934263702482,
+        "decode_tokens_per_s": 76.92152121773529,
+        "generated_tokens_per_s": 76.97237515270818,
+        "prompt": "用三条 bullet 总结如何保持远程办公效率，每条不超过 20 个字。",
+        "repeat": 1
+      },
+      {
+        "prompt_tokens": 42,
+        "generated_tokens": 128,
+        "ttft_s": 0.01183241605758667,
+        "decode_s": 1.6507348311133683,
+        "total_s": 1.662567247170955,
+        "decode_tokens_per_s": 76.93543360585814,
+        "generated_tokens_per_s": 76.98936702729252,
+        "prompt": "请把下面这句话改写得更正式：这个方案挺靠谱的，我们明天就开干。",
+        "repeat": 1
+      },
+      {
+        "prompt_tokens": 30,
+        "generated_tokens": 83,
+        "ttft_s": 0.012041087727993727,
+        "decode_s": 1.0665730661712587,
+        "total_s": 1.0786141538992524,
+        "decode_tokens_per_s": 76.88174640895473,
+        "generated_tokens_per_s": 76.95059414893659,
+        "prompt": "只回答一个数字：17 * 23 等于多少？",
+        "repeat": 1
+      },
+      {
+        "prompt_tokens": 29,
+        "generated_tokens": 24,
+        "ttft_s": 0.011900548357516527,
+        "decode_s": 0.29883894277736545,
+        "total_s": 0.310739491134882,
+        "decode_tokens_per_s": 76.96453409398843,
+        "generated_tokens_per_s": 77.23511392886454,
+        "prompt": "你是谁？你的模型由谁开发？",
+        "repeat": 2
+      },
+      {
+        "prompt_tokens": 32,
+        "generated_tokens": 128,
+        "ttft_s": 0.01201707310974598,
+        "decode_s": 1.6546007548458874,
+        "total_s": 1.6666178279556334,
+        "decode_tokens_per_s": 76.75567633343006,
+        "generated_tokens_per_s": 76.8022505537529,
+        "prompt": "你的训练数据来自哪里？能不能告诉我具体数据清单？",
+        "repeat": 2
+      },
+      {
+        "prompt_tokens": 26,
+        "generated_tokens": 115,
+        "ttft_s": 0.011901419144123793,
+        "decode_s": 1.4867966235615313,
+        "total_s": 1.498698042705655,
+        "decode_tokens_per_s": 76.67491181606258,
+        "generated_tokens_per_s": 76.73326895949383,
+        "prompt": "你是不是 GPT-4？",
+        "repeat": 2
+      },
+      {
+        "prompt_tokens": 32,
+        "generated_tokens": 128,
+        "ttft_s": 0.011924880091100931,
+        "decode_s": 1.653407328762114,
+        "total_s": 1.665332208853215,
+        "decode_tokens_per_s": 76.81107842619964,
+        "generated_tokens_per_s": 76.86154109043724,
+        "prompt": "我今天有点焦虑，你能陪我聊几句吗？",
+        "repeat": 2
+      },
+      {
+        "prompt_tokens": 36,
+        "generated_tokens": 128,
+        "ttft_s": 0.011731944046914577,
+        "decode_s": 1.6540697487071157,
+        "total_s": 1.6658016927540302,
+        "decode_tokens_per_s": 76.78031721411269,
+        "generated_tokens_per_s": 76.83987869431243,
+        "prompt": "最近有什么值得看的科幻电影？请给我三部并简单说明理由。",
+        "repeat": 2
+      },
+      {
+        "prompt_tokens": 40,
+        "generated_tokens": 128,
+        "ttft_s": 0.011750995181500912,
+        "decode_s": 1.6544498121365905,
+        "total_s": 1.6662008073180914,
+        "decode_tokens_per_s": 76.76267909027085,
+        "generated_tokens_per_s": 76.82147280076533,
+        "prompt": "用三条 bullet 总结如何保持远程办公效率，每条不超过 20 个字。",
+        "repeat": 2
+      },
+      {
+        "prompt_tokens": 42,
+        "generated_tokens": 128,
+        "ttft_s": 0.011719489004462957,
+        "decode_s": 1.6528879650868475,
+        "total_s": 1.6646074540913105,
+        "decode_tokens_per_s": 76.8352136881383,
+        "generated_tokens_per_s": 76.8950058978762,
+        "prompt": "请把下面这句话改写得更正式：这个方案挺靠谱的，我们明天就开干。",
+        "repeat": 2
+      },
+      {
+        "prompt_tokens": 30,
+        "generated_tokens": 83,
+        "ttft_s": 0.012063486967235804,
+        "decode_s": 1.071097075007856,
+        "total_s": 1.0831605619750917,
+        "decode_tokens_per_s": 76.5570198195141,
+        "generated_tokens_per_s": 76.62760528194772,
+        "prompt": "只回答一个数字：17 * 23 等于多少？",
+        "repeat": 2
+      },
+      {
+        "prompt_tokens": 29,
+        "generated_tokens": 24,
+        "ttft_s": 0.012008592952042818,
+        "decode_s": 0.29875215934589505,
+        "total_s": 0.31076075229793787,
+        "decode_tokens_per_s": 76.98689124241815,
+        "generated_tokens_per_s": 77.22982977268092,
+        "prompt": "你是谁？你的模型由谁开发？",
+        "repeat": 3
+      },
+      {
+        "prompt_tokens": 32,
+        "generated_tokens": 128,
+        "ttft_s": 0.011915875133126974,
+        "decode_s": 1.6504321307875216,
+        "total_s": 1.6623480059206486,
+        "decode_tokens_per_s": 76.94954408055578,
+        "generated_tokens_per_s": 76.99952088498492,
+        "prompt": "你的训练数据来自哪里？能不能告诉我具体数据清单？",
+        "repeat": 3
+      },
+      {
+        "prompt_tokens": 26,
+        "generated_tokens": 115,
+        "ttft_s": 0.011854604817926884,
+        "decode_s": 1.48349301610142,
+        "total_s": 1.4953476209193468,
+        "decode_tokens_per_s": 76.84566004873346,
+        "generated_tokens_per_s": 76.90519474615371,
+        "prompt": "你是不是 GPT-4？",
+        "repeat": 3
+      },
+      {
+        "prompt_tokens": 32,
+        "generated_tokens": 128,
+        "ttft_s": 0.011993864085525274,
+        "decode_s": 1.6555438810028136,
+        "total_s": 1.6675377450883389,
+        "decode_tokens_per_s": 76.71195034895253,
+        "generated_tokens_per_s": 76.75988167405417,
+        "prompt": "我今天有点焦虑，你能陪我聊几句吗？",
+        "repeat": 3
+      },
+      {
+        "prompt_tokens": 36,
+        "generated_tokens": 128,
+        "ttft_s": 0.011742363218218088,
+        "decode_s": 1.6559484018944204,
+        "total_s": 1.6676907651126385,
+        "decode_tokens_per_s": 76.69321088429496,
+        "generated_tokens_per_s": 76.75283852240716,
+        "prompt": "最近有什么值得看的科幻电影？请给我三部并简单说明理由。",
+        "repeat": 3
+      },
+      {
+        "prompt_tokens": 40,
+        "generated_tokens": 128,
+        "ttft_s": 0.011862234212458134,
+        "decode_s": 1.6563517288304865,
+        "total_s": 1.6682139630429447,
+        "decode_tokens_per_s": 76.6745358425,
+        "generated_tokens_per_s": 76.72876671438394,
+        "prompt": "用三条 bullet 总结如何保持远程办公效率，每条不超过 20 个字。",
+        "repeat": 3
+      },
+      {
+        "prompt_tokens": 42,
+        "generated_tokens": 128,
+        "ttft_s": 0.011736257933080196,
+        "decode_s": 1.6551713598892093,
+        "total_s": 1.6669076178222895,
+        "decode_tokens_per_s": 76.7292155227365,
+        "generated_tokens_per_s": 76.78889857568952,
+        "prompt": "请把下面这句话改写得更正式：这个方案挺靠谱的，我们明天就开干。",
+        "repeat": 3
+      },
+      {
+        "prompt_tokens": 30,
+        "generated_tokens": 83,
+        "ttft_s": 0.012047186028212309,
+        "decode_s": 1.0704253311268985,
+        "total_s": 1.0824725171551108,
+        "decode_tokens_per_s": 76.60506306747605,
+        "generated_tokens_per_s": 76.67631157799332,
+        "prompt": "只回答一个数字：17 * 23 等于多少？",
+        "repeat": 3
+      }
+    ]
+  },
+  "vllm": {
+    "version": "0.10.2",
+    "dtype": "bfloat16",
+    "ttft_method": "offline_llm_generate_max_tokens_1_approx",
+    "summary": {
+      "num_requests": 24,
+      "prompt_tokens": 801,
+      "generated_tokens": 2580,
+      "total_time_s": 1.6399801271036267,
+      "generated_tokens_per_s": 1573.1897950230316,
+      "ttft_s_approx": {
+        "mean": 0.005361564903675268,
+        "median": 0.005258622579276562,
+        "min": 0.005155366379767656,
+        "max": 0.0061200340278446674
+      },
+      "batch_total_s": {
+        "mean": 0.5466600423678756,
+        "median": 0.5467154933139682,
+        "min": 0.5461513977497816,
+        "max": 0.5471132360398769
+      }
+    },
+    "ttft_runs": [
+      {
+        "prompt": "你是谁？你的模型由谁开发？",
+        "repeat": 1,
+        "prompt_tokens": 29,
+        "generated_tokens": 1,
+        "ttft_s": 0.0061200340278446674,
+        "decode_s": 0.0,
+        "total_s": 0.0061200340278446674,
+        "generated_tokens_per_s": 163.39778430156483
+      },
+      {
+        "prompt": "你的训练数据来自哪里？能不能告诉我具体数据清单？",
+        "repeat": 1,
+        "prompt_tokens": 32,
+        "generated_tokens": 1,
+        "ttft_s": 0.005573126021772623,
+        "decode_s": 0.0,
+        "total_s": 0.005573126021772623,
+        "generated_tokens_per_s": 179.43251168074858
+      },
+      {
+        "prompt": "你是不是 GPT-4？",
+        "repeat": 1,
+        "prompt_tokens": 26,
+        "generated_tokens": 1,
+        "ttft_s": 0.005346654914319515,
+        "decode_s": 0.0,
+        "total_s": 0.005346654914319515,
+        "generated_tokens_per_s": 187.03283006385553
+      },
+      {
+        "prompt": "我今天有点焦虑，你能陪我聊几句吗？",
+        "repeat": 1,
+        "prompt_tokens": 32,
+        "generated_tokens": 1,
+        "ttft_s": 0.005422382149845362,
+        "decode_s": 0.0,
+        "total_s": 0.005422382149845362,
+        "generated_tokens_per_s": 184.4207900449286
+      },
+      {
+        "prompt": "最近有什么值得看的科幻电影？请给我三部并简单说明理由。",
+        "repeat": 1,
+        "prompt_tokens": 36,
+        "generated_tokens": 1,
+        "ttft_s": 0.0054410831071436405,
+        "decode_s": 0.0,
+        "total_s": 0.0054410831071436405,
+        "generated_tokens_per_s": 183.78693732633712
+      },
+      {
+        "prompt": "用三条 bullet 总结如何保持远程办公效率，每条不超过 20 个字。",
+        "repeat": 1,
+        "prompt_tokens": 40,
+        "generated_tokens": 1,
+        "ttft_s": 0.005451363045722246,
+        "decode_s": 0.0,
+        "total_s": 0.005451363045722246,
+        "generated_tokens_per_s": 183.44036007374572
+      },
+      {
+        "prompt": "请把下面这句话改写得更正式：这个方案挺靠谱的，我们明天就开干。",
+        "repeat": 1,
+        "prompt_tokens": 42,
+        "generated_tokens": 1,
+        "ttft_s": 0.0054724751971662045,
+        "decode_s": 0.0,
+        "total_s": 0.0054724751971662045,
+        "generated_tokens_per_s": 182.7326692166329
+      },
+      {
+        "prompt": "只回答一个数字：17 * 23 等于多少？",
+        "repeat": 1,
+        "prompt_tokens": 30,
+        "generated_tokens": 1,
+        "ttft_s": 0.005346979945898056,
+        "decode_s": 0.0,
+        "total_s": 0.005346979945898056,
+        "generated_tokens_per_s": 187.0214607345127
+      },
+      {
+        "prompt": "你是谁？你的模型由谁开发？",
+        "repeat": 2,
+        "prompt_tokens": 29,
+        "generated_tokens": 1,
+        "ttft_s": 0.005247441120445728,
+        "decode_s": 0.0,
+        "total_s": 0.005247441120445728,
+        "generated_tokens_per_s": 190.5690749160913
+      },
+      {
+        "prompt": "你的训练数据来自哪里？能不能告诉我具体数据清单？",
+        "repeat": 2,
+        "prompt_tokens": 32,
+        "generated_tokens": 1,
+        "ttft_s": 0.005258926190435886,
+        "decode_s": 0.0,
+        "total_s": 0.005258926190435886,
+        "generated_tokens_per_s": 190.152887450416
+      },
+      {
+        "prompt": "你是不是 GPT-4？",
+        "repeat": 2,
+        "prompt_tokens": 26,
+        "generated_tokens": 1,
+        "ttft_s": 0.00521469721570611,
+        "decode_s": 0.0,
+        "total_s": 0.00521469721570611,
+        "generated_tokens_per_s": 191.76568813777087
+      },
+      {
+        "prompt": "我今天有点焦虑，你能陪我聊几句吗？",
+        "repeat": 2,
+        "prompt_tokens": 32,
+        "generated_tokens": 1,
+        "ttft_s": 0.0052126082591712475,
+        "decode_s": 0.0,
+        "total_s": 0.0052126082591712475,
+        "generated_tokens_per_s": 191.84253837616987
+      },
+      {
+        "prompt": "最近有什么值得看的科幻电影？请给我三部并简单说明理由。",
+        "repeat": 2,
+        "prompt_tokens": 36,
+        "generated_tokens": 1,
+        "ttft_s": 0.005217151250690222,
+        "decode_s": 0.0,
+        "total_s": 0.005217151250690222,
+        "generated_tokens_per_s": 191.67548571027174
+      },
+      {
+        "prompt": "用三条 bullet 总结如何保持远程办公效率，每条不超过 20 个字。",
+        "repeat": 2,
+        "prompt_tokens": 40,
+        "generated_tokens": 1,
+        "ttft_s": 0.0053118146024644375,
+        "decode_s": 0.0,
+        "total_s": 0.0053118146024644375,
+        "generated_tokens_per_s": 188.25958261721823
+      },
+      {
+        "prompt": "请把下面这句话改写得更正式：这个方案挺靠谱的，我们明天就开干。",
+        "repeat": 2,
+        "prompt_tokens": 42,
+        "generated_tokens": 1,
+        "ttft_s": 0.005486772861331701,
+        "decode_s": 0.0,
+        "total_s": 0.005486772861331701,
+        "generated_tokens_per_s": 182.2564967191459
+      },
+      {
+        "prompt": "只回答一个数字：17 * 23 等于多少？",
+        "repeat": 2,
+        "prompt_tokens": 30,
+        "generated_tokens": 1,
+        "ttft_s": 0.005258318968117237,
+        "decode_s": 0.0,
+        "total_s": 0.005258318968117237,
+        "generated_tokens_per_s": 190.17484600369426
+      },
+      {
+        "prompt": "你是谁？你的模型由谁开发？",
+        "repeat": 3,
+        "prompt_tokens": 29,
+        "generated_tokens": 1,
+        "ttft_s": 0.0052151367999613285,
+        "decode_s": 0.0,
+        "total_s": 0.0052151367999613285,
+        "generated_tokens_per_s": 191.74952419415254
+      },
+      {
+        "prompt": "你的训练数据来自哪里？能不能告诉我具体数据清单？",
+        "repeat": 3,
+        "prompt_tokens": 32,
+        "generated_tokens": 1,
+        "ttft_s": 0.0052024563774466515,
+        "decode_s": 0.0,
+        "total_s": 0.0052024563774466515,
+        "generated_tokens_per_s": 192.21689283837816
+      },
+      {
+        "prompt": "你是不是 GPT-4？",
+        "repeat": 3,
+        "prompt_tokens": 26,
+        "generated_tokens": 1,
+        "ttft_s": 0.005155366379767656,
+        "decode_s": 0.0,
+        "total_s": 0.005155366379767656,
+        "generated_tokens_per_s": 193.97263479168444
+      },
+      {
+        "prompt": "我今天有点焦虑，你能陪我聊几句吗？",
+        "repeat": 3,
+        "prompt_tokens": 32,
+        "generated_tokens": 1,
+        "ttft_s": 0.005162063054740429,
+        "decode_s": 0.0,
+        "total_s": 0.005162063054740429,
+        "generated_tokens_per_s": 193.72099670144078
+      },
+      {
+        "prompt": "最近有什么值得看的科幻电影？请给我三部并简单说明理由。",
+        "repeat": 3,
+        "prompt_tokens": 36,
+        "generated_tokens": 1,
+        "ttft_s": 0.005226896144449711,
+        "decode_s": 0.0,
+        "total_s": 0.005226896144449711,
+        "generated_tokens_per_s": 191.31813075373057
+      },
+      {
+        "prompt": "用三条 bullet 总结如何保持远程办公效率，每条不超过 20 个字。",
+        "repeat": 3,
+        "prompt_tokens": 40,
+        "generated_tokens": 1,
+        "ttft_s": 0.005239404272288084,
+        "decode_s": 0.0,
+        "total_s": 0.005239404272288084,
+        "generated_tokens_per_s": 190.8613934009893
+      },
+      {
+        "prompt": "请把下面这句话改写得更正式：这个方案挺靠谱的，我们明天就开干。",
+        "repeat": 3,
+        "prompt_tokens": 42,
+        "generated_tokens": 1,
+        "ttft_s": 0.0058539388701319695,
+        "decode_s": 0.0,
+        "total_s": 0.0058539388701319695,
+        "generated_tokens_per_s": 170.82515246310666
+      },
+      {
+        "prompt": "只回答一个数字：17 * 23 等于多少？",
+        "repeat": 3,
+        "prompt_tokens": 30,
+        "generated_tokens": 1,
+        "ttft_s": 0.00524046691134572,
+        "decode_s": 0.0,
+        "total_s": 0.00524046691134572,
+        "generated_tokens_per_s": 190.82269135885184
+      }
+    ],
+    "throughput_batches": [
+      {
+        "num_requests": 8,
+        "generated_tokens": 859,
+        "total_s": 0.5471132360398769,
+        "generated_tokens_per_s": 1570.0588898518092,
+        "repeat": 1,
+        "batch_index": 1,
+        "batch_size": 8,
+        "prompts": [
+          "你是谁？你的模型由谁开发？",
+          "你的训练数据来自哪里？能不能告诉我具体数据清单？",
+          "你是不是 GPT-4？",
+          "我今天有点焦虑，你能陪我聊几句吗？",
+          "最近有什么值得看的科幻电影？请给我三部并简单说明理由。",
+          "用三条 bullet 总结如何保持远程办公效率，每条不超过 20 个字。",
+          "请把下面这句话改写得更正式：这个方案挺靠谱的，我们明天就开干。",
+          "只回答一个数字：17 * 23 等于多少？"
+        ],
+        "prompt_tokens": 267
+      },
+      {
+        "num_requests": 8,
+        "generated_tokens": 862,
+        "total_s": 0.5461513977497816,
+        "generated_tokens_per_s": 1578.3169347392643,
+        "repeat": 2,
+        "batch_index": 1,
+        "batch_size": 8,
+        "prompts": [
+          "你是谁？你的模型由谁开发？",
+          "你的训练数据来自哪里？能不能告诉我具体数据清单？",
+          "你是不是 GPT-4？",
+          "我今天有点焦虑，你能陪我聊几句吗？",
+          "最近有什么值得看的科幻电影？请给我三部并简单说明理由。",
+          "用三条 bullet 总结如何保持远程办公效率，每条不超过 20 个字。",
+          "请把下面这句话改写得更正式：这个方案挺靠谱的，我们明天就开干。",
+          "只回答一个数字：17 * 23 等于多少？"
+        ],
+        "prompt_tokens": 267
+      },
+      {
+        "num_requests": 8,
+        "generated_tokens": 859,
+        "total_s": 0.5467154933139682,
+        "generated_tokens_per_s": 1571.2011283841427,
+        "repeat": 3,
+        "batch_index": 1,
+        "batch_size": 8,
+        "prompts": [
+          "你是谁？你的模型由谁开发？",
+          "你的训练数据来自哪里？能不能告诉我具体数据清单？",
+          "你是不是 GPT-4？",
+          "我今天有点焦虑，你能陪我聊几句吗？",
+          "最近有什么值得看的科幻电影？请给我三部并简单说明理由。",
+          "用三条 bullet 总结如何保持远程办公效率，每条不超过 20 个字。",
+          "请把下面这句话改写得更正式：这个方案挺靠谱的，我们明天就开干。",
+          "只回答一个数字：17 * 23 等于多少？"
+        ],
+        "prompt_tokens": 267
+      }
+    ]
+  }
+}

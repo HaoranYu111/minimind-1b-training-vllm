@@ -1,0 +1,9 @@
+{
+  "log_path": "sft/logs/metrics_20260622_033820.jsonl",
+  "rows": 4223,
+  "first_step": 20,
+  "last_step": 84441,
+  "ema_alpha": 0.18181818181818182,
+  "ema_span": 10.0,
+  "output_dir": "sft"
+}

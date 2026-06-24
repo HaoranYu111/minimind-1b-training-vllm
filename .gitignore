@@ -1,0 +1,63 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+.venv-*/
+venv/
+env/
+
+# Local IDE / OS files
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local Codex/agent runtime state
+AGENTS.md
+.agents/
+.codex/
+
+# HuggingFace / model cache
+.hf-cache/
+.cache/
+
+# Large datasets
+dataset/*.jsonl
+dataset/*.json
+!dataset/dataset.md
+
+# Training checkpoints and model weights
+deepspeed/ds_checkpoints/
+sft/weights/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+!vllm/minimind-sft-bf16/config.json
+!vllm/minimind-sft-bf16/generation_config.json
+!vllm/minimind-sft-bf16/tokenizer_config.json
+
+# Raw training logs and transient SFT outputs
+deepspeed/ds_logs/
+sft/logs/
+sft/bin/
+logs/
+runs/
+wandb/
+tensorboard/
+
+# vLLM exported large weights are ignored by *.safetensors.
+# Keep small HF-style config/tokenizer/plugin source files tracked.
+
+# Temporary files
+tmp/
+temp/
+*.tmp

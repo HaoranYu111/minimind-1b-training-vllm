@@ -1,0 +1,9 @@
+{
+  "log_path": "deepspeed/ds_logs/metrics_20260611_093527.jsonl",
+  "rows": 662,
+  "first_step": 100,
+  "last_step": 66162,
+  "ema_alpha": 0.18181818181818182,
+  "ema_span": 10.0,
+  "output_dir": "report/pretrain_sft_metric_plots"
+}
